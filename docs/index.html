@@ -148,6 +148,35 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<div class="countdown" id="countdown">
+  <div class="cd-box"><span id="cd-days">--</span><small>Days</small></div>
+  <div class="cd-box"><span id="cd-hours">--</span><small>Hours</small></div>
+  <div class="cd-box"><span id="cd-mins">--</span><small>Minutes</small></div>
+  <div class="cd-box"><span id="cd-secs">--</span><small>Seconds</small></div>
+</div>
+<script>
+(function () {
+  // Date de la cérémonie (heure de Paris, été = +02:00)
+  var target = new Date("2027-07-03T15:30:00+02:00").getTime();
+  var box = document.getElementById("countdown");
+
+  function tick() {
+    var diff = target - Date.now();
+    if (diff <= 0) {
+      box.innerHTML = '<p class="cd-done">Today is the day!</p>';
+      clearInterval(timer);
+      return;
+    }
+    var s = Math.floor(diff / 1000);
+    document.getElementById("cd-days").textContent  = Math.floor(s / 86400);
+    document.getElementById("cd-hours").textContent = Math.floor((s % 86400) / 3600);
+    document.getElementById("cd-mins").textContent  = Math.floor((s % 3600) / 60);
+    document.getElementById("cd-secs").textContent  = s % 60;
+  }
+  var timer = setInterval(tick, 1000);
+  tick();
+})();
+</script>
 <div class="timeline">
 <div class="event">
 <div class="time">

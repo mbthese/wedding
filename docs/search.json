@@ -1,12 +1,5 @@
 [
   {
-    "objectID": "Infos.html",
-    "href": "Infos.html",
-    "title": "Practical Information",
-    "section": "",
-    "text": "Location\nOur wedding will take place in two places:\nCeremony : Saint Maixent, 86310 Haims.\nDinner : Domaine de Tranchemule, 36800 Migné."
-  },
-  {
     "objectID": "Questions.html",
     "href": "Questions.html",
     "title": "Questions",
@@ -14,17 +7,24 @@
     "text": "Frequently Asked Questions:\n\nWhat’s the dress code?\nNo pressure—everyone can dress however they like! A quick tip: avoid heels that are too thin, since part of the day takes place outdoors in a garden.\n\n\nWhat’s the weather like in France in July?\nIt’s summer! July is the hottest month, and heat waves are becoming more frequent. On average, the temperature is around 30°C, and evenings can cool down. There’s also a risk of rain, often in the form of showers or thunderstorms in the late afternoon."
   },
   {
-    "objectID": "Presence.html",
-    "href": "Presence.html",
-    "title": "Presence",
+    "objectID": "Infos.html",
+    "href": "Infos.html",
+    "title": "Practical Information",
     "section": "",
-    "text": "Will you be joining us?\nPlease pretty pretty confirm your attendance by March 3, 2026—it really helps us plan everything."
+    "text": "Location\nOur wedding will take place in two places:\nCeremony : Saint Maixent, 86310 Haims.\nDinner : Domaine de Tranchemule, 36800 Migné."
   },
   {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Programme",
     "section": "",
-    "text": "3:00 PM\n\n\nReception Saint Maixent, 86310 Haims\n\n\n\n\n3:30 PM\n\n\nSecular ceremony Exchange of vows, surrounded by our loved ones\n\n\n\n\nTo follow\n\n\nReception Domaine de St Maixent\n\n\n\n\n6:30 PM\n\n\nDinner Departure for the Domaine de Tranchemule, 36800 Migné. Meet at 7:30 PM for a seated dinner, then let’s dance the night away!"
+    "text": "--Days\n  --Hours\n  --Minutes\n  --Seconds\n\n\n\n\n\n3:00 PM\n\n\nReception Saint Maixent, 86310 Haims\n\n\n\n\n3:30 PM\n\n\nSecular ceremony Exchange of vows, surrounded by our loved ones\n\n\n\n\nTo follow\n\n\nReception Domaine de St Maixent\n\n\n\n\n6:30 PM\n\n\nDinner Departure for the Domaine de Tranchemule, 36800 Migné. Meet at 7:30 PM for a seated dinner, then let’s dance the night away!"
+  },
+  {
+    "objectID": "Presence.html",
+    "href": "Presence.html",
+    "title": "Presence",
+    "section": "",
+    "text": "Will you be joining us?\nPlease pretty pretty confirm your attendance by March 3, 2026—it really helps us plan everything."
   }
 ]
