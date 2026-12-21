@@ -4,13 +4,13 @@ format: html
 ---
 
 ::: {.intro}
-Can you believe it? Our wedding day!
+Can you believe it? We're getting married!!!! 😜🥳
 
 ::: {.names}
 Marion & Driss
 :::
 
-are thrilled to invite you in
+are thrilled to invite you
 :::
 
 ```{=html}
