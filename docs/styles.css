@@ -11,13 +11,14 @@
 }
 
 body {
+  position: relative;
+  z-index: 0;                /* crée un contexte d'empilement : le corail reste visible */
   background-color: var(--creme);
   color: var(--vert-text);
   font-family: 'Cormorant Garamond', serif;
   font-size: 1.25rem;
 }
 
-/* Corail : une seule fois, à droite, un peu transparent */
 body::before {
   content: "";
   position: fixed;
@@ -43,17 +44,12 @@ body::before {
 /* Bandeau (barre de navigation) */
 .navbar {
   background-color: var(--vert) !important;
-}
-.navbar .navbar-brand,
-.navbar .navbar-title,
-.navbar .nav-link,
-.navbar .menu-text {
-  color: var(--vert-dark) !important;
-  font-weight: 600;
-}
-.navbar .nav-link:hover,
-.navbar .nav-link.active {
-  color: var(--vert-deep) !important;
+  background-image:
+    linear-gradient(rgba(220, 235, 214, 0.55), rgba(220, 235, 214, 0.55)),
+    url('image/coral.png') !important;
+  background-size: cover, auto 100% !important;
+  background-position: center, center !important;
+  background-repeat: no-repeat, repeat-x !important;
 }
 
 /* Titres */
