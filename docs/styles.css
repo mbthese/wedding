@@ -1,1 +1,94 @@
 /* css styles */
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@400;600&display=swap');
+
+:root {
+  --rose: #F8E6E8;        /* rose pâle : bandeau, bordures */
+  --rose-deep: #e75887;   /* rose foncé : écriture du bandeau, horaires */
+  --vert: #dcebd6;
+  --vert-dark: #3f6444;   /* titres niveau 1 */
+  --vert-text: #4f7a54;   /* texte courant */
+  --vert-deep: #749964;   /* titres niveau 2 */
+  --creme: #fffaf7;
+}
+
+body {
+  background-color: var(--creme);
+  color: var(--vert-text);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.25rem;
+}
+
+/* Bandeau (barre de navigation) */
+.navbar {
+  background-color: var(--rose) !important;
+}
+.navbar .navbar-brand,
+.navbar .navbar-title,
+.navbar .nav-link,
+.navbar .menu-text {
+  color: var(--rose-deep) !important;
+  font-weight: 600;
+}
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: #b84a6e !important;
+}
+
+/* Titres */
+h1.title {
+  font-family: 'Great Vibes', cursive;
+  font-size: 4rem;
+  font-weight: 400;
+  color: var(--vert-dark);
+  text-align: center;
+  margin: 1.5rem 0 2rem;
+}
+h2, h3 {
+  color: var(--vert-deep);
+}
+
+/* Frise */
+.timeline {
+  max-width: 640px;
+  margin: 0 auto;
+  border-left: 3px solid var(--rose);
+  padding-left: 1.5rem;
+}
+
+.event {
+  position: relative;
+  background: var(--creme);
+  color: var(--vert-text);
+  border: 2px solid var(--rose);
+  border-radius: 16px;
+  padding: 1rem 1.4rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 12px rgba(184, 74, 110, 0.12);
+}
+
+.event::before {
+  content: "";
+  position: absolute;
+  left: -2.2rem;
+  top: 1.4rem;
+  width: 14px;
+  height: 14px;
+  background: var(--rose-deep);
+  border-radius: 50%;
+  border: 3px solid var(--creme);
+}
+
+.time {
+  font-family: 'Great Vibes', cursive;
+  font-size: 2.2rem;
+  color: var(--rose-deep);
+  line-height: 1.1;
+}
+
+.what strong {
+  color: var(--vert-deep);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-size: 1rem;
+}

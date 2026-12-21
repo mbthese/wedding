@@ -3,17 +3,46 @@ title: "Programme"
 format: html
 ---
 
-**3:00 p.m.**
-Reception at Saint Maixent, 86310 Haims.
+::: {.timeline}
 
+::: {.event}
+::: {.time}
+3:00 PM
+:::
+::: {.what}
+**Reception**<br>
+Saint Maixent, 86310 Haims
+:::
+:::
 
-**3:30 p.m.**
-Secular ceremony and exchange of vows, surrounded by our loved ones.
+::: {.event}
+::: {.time}
+3:30 PM
+:::
+::: {.what}
+**Secular ceremony**<br>
+Exchange of vows, surrounded by our loved ones
+:::
+:::
 
+::: {.event}
+::: {.time}
+To follow
+:::
+::: {.what}
+**Reception**<br>
+Domaine de St Maixent
+:::
+:::
 
-**To follow**
-Reception at the Domaine de St Maixent.
+::: {.event}
+::: {.time}
+6:30 PM
+:::
+::: {.what}
+**Dinner**<br>
+Departure for the Domaine de Tranchemule, 36800 Migné. Meet at 7:30 PM for a seated dinner, then let's dance the night away!
+:::
+:::
 
-
-**6:30 PM**
-Dinner: Departure for the Domaine de Tranchemule, 36800 Migné. Meet at 7:30 PM for a seated dinner, then let’s dance the night away!
+:::
