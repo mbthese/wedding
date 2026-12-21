@@ -1,0 +1,16 @@
+---
+title: "Practical Information"
+format: html
+---
+
+# Location
+
+Our wedding will take place in two places: 
+
+*Ceremony* : Saint Maixent, 86310 Haims.
+
+*Dinner* : Domaine de Tranchemule, 36800 Migné.
+
+<header>
+  <img src="imgage/Map.png" alt="Wedding locations" style="width: 100%; height: auto; max-height: 300px; object-fit: cover;">
+</header>

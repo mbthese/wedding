@@ -5,10 +5,10 @@ website:
   title: "Marion & Driss Wedding"
   navbar:
     left:
-      - href: Index.qmd
+      - href: index.qmd
         text: Programme
       - href: Infos.qmd
-        text: Infos pratiques
+        text: Practical Information
       - href: Presence.qmd
         text: Presence
       - href: Questions.qmd
@@ -22,12 +22,3 @@ format:
       - brand
     css: styles.css
     toc: true
-
-# body-footer:
-  #   Cette page vous est proposée par <email>
-  announcement: 
-   icon: info-circle
-   dismissable: true
-   content: "**Soon maried! It's unbelievable** !"
-   type: primary
-   position: below-navbar
