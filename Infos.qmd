@@ -12,7 +12,7 @@ Our wedding will take place in two places:
 *Dinner* : Domaine de Tranchemule, 36800 Migné.
 
  
-![](image/Maps.png){fig-align="center" width="100%"}
+![](image/Map.png){fig-align="center" width="100%"}
 
 # Sleeping
 

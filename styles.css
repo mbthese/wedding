@@ -11,20 +11,33 @@
 }
 
 body {
-  background: url('image/coffea2.jpg') center / cover no-repeat fixed;
-  background-color: var(--vert-pale);
+  background-color: var(--creme);
   color: var(--vert-text);
   font-family: 'Cormorant Garamond', serif;
   font-size: 1.25rem;
 }
 
-/* Panneau de contenu : garde le texte lisible sur la photo */
-main.content {
-  background: rgba(255, 250, 247, 0.88);
-  border-radius: 16px;
-  padding: 1.5rem;
-  margin-top: 1.5rem;
-  margin-bottom: 1.5rem;
+/* Corail : une seule fois, à droite, un peu transparent */
+body::before {
+  content: "";
+  position: fixed;
+  top: 50%;
+  right: 2vw;
+  transform: translateY(-50%);
+  width: 280px;
+  height: 380px;
+  background: url('image/coral.png') no-repeat center right / contain;
+  opacity: 0.35;
+  pointer-events: none;
+  z-index: -1;
+}
+
+@media (max-width: 768px) {
+  body::before {
+    width: 140px;
+    height: 200px;
+    opacity: 0.25;
+  }
 }
 
 /* Bandeau (barre de navigation) */
