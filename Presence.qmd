@@ -1,0 +1,9 @@
+---
+title: "Presence"
+format: html
+---
+
+Will you be joining us?
+
+Please pretty pretty confirm your attendance by March 3, 2026—it really helps us plan everything.
+
