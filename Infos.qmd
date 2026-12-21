@@ -11,6 +11,75 @@ Our wedding will take place in two places:
 
 *Dinner* : Domaine de Tranchemule, 36800 Migné.
 
-<header>
-  <img src="image/Map.png" alt="Wedding locations" style="width: 100%; height: auto; max-height: 300px; object-fit: cover;">
-</header>
+ 
+![](image/Maps.png){fig-align="center" width="100%"}
+
+# Sleeping
+
+Feel free to stay a few extra days to explore this magnificent region! Our wedding will take place between Migné (Indre) and Béthines (Vienne), at the gateway to the Brenne Regional Nature Park, the land of a thousand ponds, the "Green Venice"! If you'd like to extend your stay, the region is full of wonderful places to visit: the Beauval ZooParc and the Haute Touche Nature Reserve for animal lovers, Futuroscope for kids (and adults), the spa town of La Roche-Posay, the medieval town of Chauvigny, the village of Angles-sur-Anglin, Fontgombault Abbey, and Saint-Savin Abbey, a UNESCO World Heritage Site. The châteaux of the Loire Valley are also within easy driving distance.
+
+- **Airbnb**: find accommodations on [Airbnb](https://www.airbnb.fr)
+- **Gîtes de France**: vacation rentals, cottages and bed and breakfasts on [Gîtes de France](https://www.gites-de-france.com)
+- **Airports**: Paris, Poitiers
+- **Train stations**: Poitiers, Montmorillon ([SNCF Connect](https://www.sncf-connect.com/))
+
+## Migné
+
+- **Auberge Les 2 Pierres**: 12 rooms, 25 people
+- **Gîte des Trois Fourneaux**: 4 rooms, 10 people · 09 78 35 01 65
+- **Gîte de Pied Monant**: 3 rooms, 10 people · 06 75 45 60 88 / 06 08 30 70 84
+
+## Douadic
+
+- **Domaine du Prieuré**: 5 rooms, 12 people · 06 20 22 53 57 · <contact@domaine-du-prieure-36.com> · [website](https://www.domaine-du-prieure-36.com)
+- **Château du Pin**: 1 room, 4 people · 02 54 37 40 55 / 06 83 48 55 34 · <elisabethzacharie@orange.fr> · [website](https://www.chateaudupin.fr)
+
+## Rosnay
+
+- **Maison d'hôtes du Domaine de la Crapaudine**: 3 rooms · 02 54 37 77 12 / 07 86 87 18 50 · <la.crapaudine@orange.fr> · [website](https://www.domaine-de-la-crapaudine.fr)
+- **La Ferme des Buttons**: 3 rooms · 06 52 29 05 84 / 02 54 37 11 76 · <lafermedesbuttons@gmail.com> · [website](https://www.bienvenue-a-la-ferme.com)
+- **La Lézarderie**: 4 rooms · 06 07 44 80 37 / 06 88 68 93 58 · <jeff.hellio@gmail.com>
+- **Le Pas de la Mule**: 3 rooms, 7 people · 06 70 80 07 51 · <lepasdelamule36@gmail.com>
+- **La Ferme de Bois Retrait**: 4 people · 06 84 15 46 42 · <fermedeboisretrait@gmail.com>
+
+## Ruffec
+
+- **Cottage du Tremble**: [website](https://www.epineau.com)
+- **Chez P'tit Jean**: 5 rooms, 10 people · 02 54 37 70 05 · <chemindebonargent@orange.fr>
+
+## Le Blanc
+
+- **Domaine le Cerf Thibault**: 5 rooms, 1 small studio, 1 gîte (18 people), in the Brenne · 06 67 89 19 69 / 06 63 68 00 00 · <info@lecerfthibault.fr>
+- **Moncoeur**: 5 rooms, 14 people · 06 86 90 05 31 · <marielle.friede@gmail.com>
+
+## Concremiers
+
+- **La Maison Bleue**: 3 rooms, 7 people · 06 07 61 04 24 · <lamaisonbleuba@hotmail.com>
+
+## Belâbre
+
+- **Gîte "Le Berry"**: 7 people · 02 54 37 85 17 / 07 87 37 24 42 · <ks.leberry@gmail.com>
+- **Le Petit Mareuil**: 3 rooms · 02 54 37 62 94 / 06 88 64 34 27 / 09 78 35 01 65 · <jean.taillebourg@orange.fr> · [website](https://www.gite-petit-mareuil.com)
+- **Gîte l'Étang de Drait**: 7 rooms · 02 54 37 97 32 / 06 27 27 47 32 / 06 88 19 67 48
+
+## Pouligny-Saint-Pierre
+
+- **Gîte d'Azé**: 2 rooms, 6 people · 06 79 39 33 22
+- **La Grange, Écogîte Les Saules**: 3 rooms, 12 people · 07 49 96 00 97 · <contact.ecogitelessaules@gmail.com> · [website](https://www.ecogite-acceuilvelo.fr)
+- **Gîte de Mont-la-Chapelle**: 2 rooms, 4 people · 07 67 28 42 49 / 09 78 35 01 65 · <cretore13@gmail.com>
+- **Gîte Bien-être**: 2 rooms, 4 people · 06 60 79 55 90 · <celineniqueux@hotmail.fr>
+
+## Mauvières
+
+- **Meublé Les Bordes**: 3 rooms, 6 people · 09 78 35 01 65 · <alicehed@hotmail.com>
+- **Domaine des Petites Ages**: 9 rooms · 02 54 37 97 32 / 06 27 27 47 32 / 06 88 19 67 48 · <lespetitesages@aol.com> · [website](http://lespetitesages.free.fr)
+
+## Béthines
+
+- **Gîte La Boissière**: 9 rue de la Boissière, 86310 Béthines · +33 6 37 77 86 83 / +33 2 54 37 57 16
+- **Gîte de la Gâtine**: 2 La Gâtine, 86290 Journet · +33 6 70 00 47 82
+- **Gîte Le Moulin Brûlé**: 1 Le Moulin de Béthines, 86310 Béthines · 06 12 46 58 66
+
+## Saint-Hilaire-sur-Benaize
+
+- **Le Gîte de la Benaize**: 10 route de Le Blanc, 36370 Saint-Hilaire-sur-Benaize · 02 54 37 80 52

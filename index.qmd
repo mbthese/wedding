@@ -1,7 +1,17 @@
 ---
-title: "Programme"
+pagetitle: "Programme"
 format: html
 ---
+
+::: {.intro}
+Can you believe it? Our wedding day!
+
+::: {.names}
+Marion & Driss
+:::
+
+are thrilled to invite you in
+:::
 
 ```{=html}
 <div class="countdown" id="countdown">
@@ -12,10 +22,8 @@ format: html
 </div>
 <script>
 (function () {
-  // Date de la cérémonie (heure de Paris, été = +02:00)
   var target = new Date("2027-07-03T15:30:00+02:00").getTime();
   var box = document.getElementById("countdown");
-
   function tick() {
     var diff = target - Date.now();
     if (diff <= 0) {
@@ -34,6 +42,8 @@ format: html
 })();
 </script>
 ```
+
+## Programme
 
 ::: {.timeline}
 

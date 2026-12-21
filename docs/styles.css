@@ -2,36 +2,45 @@
 @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@400;600&display=swap');
 
 :root {
-  --rose: #F8E6E8;        /* rose pâle : bandeau, bordures */
-  --rose-deep: #e75887;   /* rose foncé : écriture du bandeau, horaires */
-  --vert: #dcebd6;
-  --vert-dark: #3f6444;   /* titres niveau 1 */
-  --vert-text: #4f7a54;   /* texte courant */
-  --vert-deep: #749964;   /* titres niveau 2 */
+  --vert-pale: #eef5ea;   /* fonds très clairs */
+  --vert: #dcebd6;        /* vert clair : bandeau, bordures */
+  --vert-deep: #5f8a5a;   /* titres niveau 2, détails */
+  --vert-text: #3f6444;   /* texte courant */
+  --vert-dark: #2b4a32;   /* titres niveau 1, horaires */
   --creme: #fffaf7;
 }
 
 body {
-  background-color: var(--creme);
+  background: url('image/coffea2.jpg') center / cover no-repeat fixed;
+  background-color: var(--vert-pale);
   color: var(--vert-text);
   font-family: 'Cormorant Garamond', serif;
   font-size: 1.25rem;
 }
 
+/* Panneau de contenu : garde le texte lisible sur la photo */
+main.content {
+  background: rgba(255, 250, 247, 0.88);
+  border-radius: 16px;
+  padding: 1.5rem;
+  margin-top: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
 /* Bandeau (barre de navigation) */
 .navbar {
-  background-color: var(--rose) !important;
+  background-color: var(--vert) !important;
 }
 .navbar .navbar-brand,
 .navbar .navbar-title,
 .navbar .nav-link,
 .navbar .menu-text {
-  color: var(--rose-deep) !important;
+  color: var(--vert-dark) !important;
   font-weight: 600;
 }
 .navbar .nav-link:hover,
 .navbar .nav-link.active {
-  color: #b84a6e !important;
+  color: var(--vert-deep) !important;
 }
 
 /* Titres */
@@ -46,45 +55,30 @@ h1.title {
 h2, h3 {
   color: var(--vert-deep);
 }
-
-/* Frise */
-.timeline {
-  max-width: 640px;
-  margin: 0 auto;
-  border-left: 3px solid var(--rose);
-  padding-left: 1.5rem;
+h2#programme {
+  font-family: 'Great Vibes', cursive;
+  font-size: 3rem;
+  font-weight: 400;
+  text-align: center;
+  color: var(--vert-dark);
+  margin: 1rem 0 1.5rem;
+  border-bottom: none;
 }
 
-.event {
-  position: relative;
-  background: var(--creme);
+/* Texte d'introduction */
+.intro {
+  text-align: center;
+  font-size: 1.5rem;
   color: var(--vert-text);
-  border: 2px solid var(--rose);
-  border-radius: 16px;
-  padding: 1rem 1.4rem;
-  margin-bottom: 1.5rem;
-  box-shadow: 0 4px 12px rgba(184, 74, 110, 0.12);
+  margin: 1rem auto 1.5rem;
+  line-height: 1.6;
 }
-
-.event::before {
-  content: "";
-  position: absolute;
-  left: -2.2rem;
-  top: 1.4rem;
-  width: 14px;
-  height: 14px;
-  background: var(--rose-deep);
-  border-radius: 50%;
-  border: 3px solid var(--creme);
-}
-
-.time {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 1.6rem;
-  font-weight: 600;
-  letter-spacing: 0.05em;
-  color: var(--rose-deep);
+.intro .names {
+  font-family: 'Great Vibes', cursive;
+  font-size: 4.2rem;
   line-height: 1.2;
+  color: var(--vert-dark);
+  margin: 0.2rem 0;
 }
 
 /* Compte à rebours */
@@ -97,19 +91,19 @@ h2, h3 {
 }
 .cd-box {
   background: var(--creme);
-  border: 2px solid var(--rose);
+  border: 2px solid var(--vert);
   border-radius: 16px;
   min-width: 90px;
   padding: 0.8rem 1rem;
   text-align: center;
-  box-shadow: 0 4px 12px rgba(184, 74, 110, 0.12);
+  box-shadow: 0 4px 12px rgba(43, 74, 50, 0.15);
 }
 .cd-box span {
   display: block;
   font-size: 2.6rem;
   font-weight: 600;
   line-height: 1;
-  color: var(--rose-deep);
+  color: var(--vert-dark);
 }
 .cd-box small {
   display: block;
@@ -122,9 +116,45 @@ h2, h3 {
 .cd-done {
   font-family: 'Great Vibes', cursive;
   font-size: 2.5rem;
-  color: var(--rose-deep);
+  color: var(--vert-dark);
 }
 
+/* Frise */
+.timeline {
+  max-width: 640px;
+  margin: 0 auto;
+  border-left: 3px solid var(--vert);
+  padding-left: 1.5rem;
+}
+.event {
+  position: relative;
+  background: var(--creme);
+  color: var(--vert-text);
+  border: 2px solid var(--vert);
+  border-radius: 16px;
+  padding: 1rem 1.4rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 12px rgba(43, 74, 50, 0.15);
+}
+.event::before {
+  content: "";
+  position: absolute;
+  left: -2.2rem;
+  top: 1.4rem;
+  width: 14px;
+  height: 14px;
+  background: var(--vert-deep);
+  border-radius: 50%;
+  border: 3px solid var(--creme);
+}
+.time {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.6rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: var(--vert-dark);
+  line-height: 1.2;
+}
 .what strong {
   color: var(--vert-deep);
   font-weight: 600;
